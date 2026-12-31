@@ -43,7 +43,7 @@ def paragraph_retriever(llm):
             "§ 14 BGB",
             {
                 "query": "",
-                "filter": 'and(eq("paragraph", "13"), eq("law", BGB))',
+                "filter": 'and(eq("paragraph", "14"), eq("law", "BGB"))',
             }
         ),
         (
